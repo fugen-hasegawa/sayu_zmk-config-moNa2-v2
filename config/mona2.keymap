@@ -228,7 +228,7 @@
             display-name = "LAYER_3";
             bindings = <
 &trans  &kp LC(LS(TAB))     &kp PRINTSCREEN      &kp LC(TAB)             &trans                                     &trans  &trans    &trans    &trans    &trans
-&trans  &kp LA(LEFT_ARROW)  &kp LANGUAGE_5       &kp LA(LEFT_ARROW)      &trans                             &trans  &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans
+&trans  &kp LA(LEFT_ARROW)  &kp LANGUAGE_5       &kp LA(RIGHT)           &trans                             &trans  &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans
 &trans  &kp LG(LEFT_ARROW)  &kp LG(RIGHT_ARROW)  &kp LC(LG(LEFT_ARROW))  &kp LC(LG(RIGHT_ARROW))  &trans    &trans  &trans  &trans    &trans    &trans    &trans
 &trans  &trans              &trans               &trans                  &trans                   &trans    &trans  &trans                                &trans
             >;
